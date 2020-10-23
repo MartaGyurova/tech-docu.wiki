@@ -19,4 +19,4 @@ Here is my documentation
 ![This is a fluffy cat.](https://github.com/MartaGyurova/tech-docu/blob/main/beautiful-fluffy-cat-british-longhair.jpg)
 
 ### Here you can directly email me:
-[marta.gyurova@gmail.com](mailto:marta.gyurova@gmail.com)
+[mcranthii@gmail.com](mailto:mcranthii@gmail.com)
