@@ -2,11 +2,14 @@
 ## Subtitle
 Here is my documentation
 
+### Here is a table
 | Table | 1 | 2 | 
 --- | --- | --- 
 | 3 | 1, 3 | 2, 3 |
 | 4 | 1, 4 | 2, 4 |
 
+### Here is an image
 ![This is a fluffy cat.](https://github.com/MartaGyurova/tech-docu/blob/main/beautiful-fluffy-cat-british-longhair.jpg)
 
+### Here you can directly email me here:
 [marta.gyurova@gmail.com](mailto:marta.gyurova@gmail.com)
