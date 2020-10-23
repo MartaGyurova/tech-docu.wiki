@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Title](#Title)
+2. [My Subtitle](#Subtitle)
+3. [My Table](#Here-is-a-table)
+
 # Title
 ## Subtitle
 Here is my documentation
