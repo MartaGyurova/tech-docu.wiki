@@ -6,3 +6,5 @@ Here is my documentation
 --- | --- | --- 
 | 3 | 1, 3 | 2, 3 |
 | 4 | 1, 4 | 2, 4 |
+
+![This is a fluffy cat.](https://github.com/MartaGyurova/tech-docu/blob/main/beautiful-fluffy-cat-british-longhair.jpg)
