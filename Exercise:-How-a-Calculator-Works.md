@@ -16,3 +16,6 @@ Here you will find information on the types of buttons a calculator has and what
 | - | Subtraction |
 | * | Multiplication |
 | : | Division |
+| . | Decimal point |
+| % | Percent |
+| = | Result |
