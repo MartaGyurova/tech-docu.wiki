@@ -14,3 +14,5 @@ Here you will find information on the types of buttons a calculator has and what
 | C | Clear input |
 | + | Addition |
 | - | Subtraction |
+| * | Multiplication |
+| : | Division |
