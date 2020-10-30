@@ -9,6 +9,8 @@ The calculator is used to perform basic arithmetic operations such as:
 of numbers.
 ## Calculator buttons and their meanings
 Here you will find information on the types of buttons a calculator has and what their meaning is.
-| Clear input
-| Addition
-| Subtraction 
+| Button | Meaning |
+--- | ---
+| C | Clear input |
+| + | Addition |
+| - | Subtraction |
