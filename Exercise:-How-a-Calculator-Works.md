@@ -48,7 +48,7 @@ To perform the calculation 10+5 you have to:
 The answer is shown on the display.
 
 ### Example 2
-To perform the calculation 5+2-3:
+To perform the calculation 5+2-3 you have to:
 1. Input the number 5
 2. Press the + button
 3. Input the number 2
@@ -59,7 +59,7 @@ To perform the calculation 5+2-3:
 The answer is shown on your display
 
 ### Example 3
-To perform the calculation (-25/5)*2:
+To perform the calculation (-25/5)*2 you have to:
 1. Press the () button to open brackets
 2. Press the -/+ button
 3. Input the number 25
