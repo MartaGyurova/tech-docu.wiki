@@ -71,3 +71,6 @@ To perform the calculation (-25/5)*2 you have to:
 9. Press the = button
 
 The answer is shown on the display.
+
+### Still need help? 
+Contact 
