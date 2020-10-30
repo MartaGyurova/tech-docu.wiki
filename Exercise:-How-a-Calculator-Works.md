@@ -16,6 +16,8 @@ Here you will find information on the types of buttons a calculator has and what
 | - | Subtraction |
 | * | Multiplication |
 | : | Division |
+| () | Brackets |
+| +/- | Toggle positive/negative number |
 | . | Decimal point |
 | % | Percent |
 | = | Result |
