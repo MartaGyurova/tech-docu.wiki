@@ -1,6 +1,9 @@
 # A guide to using the calculator application
 In this topic you will learn how to use the calculator app on your smartphone. 
 
+1. [What is a calculator used for?](#What-is-the-calculator-used-for)
+2. [Calculator buttons and their meanings](#Calculator-buttons-and-their-meanings)
+3. [How to use the calculator with steps and examples](#How-to-use-the-calculator)
 
 ## What is the calculator used for?
 The calculator is used to perform basic arithmetic operations such as:
