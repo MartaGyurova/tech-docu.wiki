@@ -31,7 +31,8 @@ Here are the steps to make any operation between numbers after you open the calc
 2. Press button for desired operation
 3. Input second number
 4. Press the = button
-The result will be on your screen. If you have more than 2 numbers, simply repeat steps 2 and 3 before you press the = button.
+
+The result will be on your screen.
 
 ### Example 1
 To perform the calculation 10+5 you have to:
@@ -39,9 +40,21 @@ To perform the calculation 10+5 you have to:
 2. Press the + button
 3. Input the number 5
 4. Press the = button
+
 The answer is shown on the display.
 
 ### Example 2
+To perform the calculation 5+2-3:
+1. Input the number 5
+2. Press the + button
+3. Input the number 2
+4. Press the - button
+5. Input the number 3
+6. Press the = button
+
+The answer is shown on your display
+
+### Example 3
 To perform the calculation (-25/5)*2:
 1. Press the () button to open brackets
 2. Press the -/+ button
@@ -52,4 +65,5 @@ To perform the calculation (-25/5)*2:
 7. Press the * button
 8. Input the number 2
 9. Press the = button
+
 The answer is shown on the display.
