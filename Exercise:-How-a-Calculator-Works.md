@@ -73,4 +73,4 @@ To perform the calculation (-25/5)*2 you have to:
 The answer is shown on the display.
 
 ### Still need help? 
-Contact 
+Contact [mcranthii@gmail.com](mailto::mcranthii@gmail.com)
