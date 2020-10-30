@@ -1,6 +1,7 @@
 # A guide to using the calculator application
 In this topic you will learn how to use the calculator app on your smartphone. 
 
+
 ## What is the calculator used for?
 The calculator is used to perform basic arithmetic operations such as:
 - addition,
