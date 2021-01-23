@@ -73,6 +73,8 @@ After successfully adding to wishlist it will display this on the screen:
 
 ![This is the added to wish list option.](https://github.com/MartaGyurova/tech-docu/blob/main/addedToWishlist.jpg)
 
+You will now see the game in your wishlist
+
 ***
 ## How to purchase a game
 ### Prerequisites
