@@ -50,6 +50,7 @@ To be able to search for games, you need to be logged in your Steam account.
 2. Go to the search field
 
 ![This is the search field option.](https://github.com/MartaGyurova/tech-docu/blob/main/searchForGame.jpg)
+
 3. Write the name of the game
 
 If the game is available in Steam, it will show up on the screen.
@@ -77,15 +78,21 @@ To purchase a game, you need to be logged in your Steam account
 ### Steps
 1. Search for the game you want to purchase (You can use [How to search for games?](#How-to-search-for-games) for reference)
 2. Select it to open its profile
-3. Click on the "Add to Cart"
+3. Scroll down until you see an option "Add to Cart"
+4. Click on the "Add to Cart"
+
 ![This is the add to cart option.](https://github.com/MartaGyurova/tech-docu/blob/main/addToCart.PNG)
-4. Then click on the "Purchase for myself" option
+
+5. Then click on the "Purchase for myself" option
+
 ![This is the add to cart option.](https://github.com/MartaGyurova/tech-docu/blob/main/purchase.PNG)
+
 It will redirect you to the Payment Info screen.
-5. Select your payment method and input the required information
-6. Click "Continue"
-7. Check the box "I agree to the terms and conditions"
-8. Click "Purchase"
+
+6. Select your payment method and input the required information
+7. Click "Continue"
+8. Check the box "I agree to the terms and conditions"
+9. Click "Purchase"
 
 A "Thank you for your purchase" screen appears, telling you that an email confirmation of your purchase has been sent to you.
 
