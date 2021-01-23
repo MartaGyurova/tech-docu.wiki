@@ -16,6 +16,7 @@ Steam is a free cloud-based gaming library. It is an online platform which allow
 
 ## Getting started
 Here are some helpful features to get you started with your Steam account
+***
 ### How to add friends
 As a Steam user, you can add people as friends. This allows you to:
 - see when they are online, 
@@ -42,16 +43,21 @@ To be able to add friends, you need to be logged in your Steam account.
 
 Once you click on the button, a friend request will be sent to the user. They will have to accept it in order to become friends.
 
+***
+
 ### How to search for games
 #### Prerequisites 
 To be able to search for games, you need to be logged in your Steam account.
 #### Steps
 1. Open the Steam client
 2. Go to the search field
+
 ![This is the search field option.](https://github.com/MartaGyurova/tech-docu/blob/main/searchForGame.jpg)
 3. Write the name of the game
 
 If the game is available in Steam, it will show up on the screen.
+
+*** 
 
 ### How to add games to wish list
 #### Prerequisites 
@@ -64,3 +70,5 @@ To add a game to your wish list, you need to be logged in your Steam account
 
 After successfully adding to wishlist it will display this on the screen:
 ![This is the added to wish list option.](https://github.com/MartaGyurova/tech-docu/blob/main/addedToWishlist.jpg)
+
+***
