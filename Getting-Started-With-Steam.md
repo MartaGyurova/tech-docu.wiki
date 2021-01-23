@@ -104,10 +104,11 @@ A "Thank you for your purchase" screen appears, telling you that an email confir
 ### Prerequisites
 In order to start a game, you need to be logged into your Steam account and to own at least one game.
 ### Steps
-1. Open the Steam client
-2. Click on "Library" 
-3. On the left side of the screen you see all of your games in your library. Select the game you wish to start
-4. Click on "Play"
+1. Click on "Library" 
+2. On the left side of the screen you see all of your games in your library. Select the game you wish to start
+3. Click on "Play"
+
+![This is the play game option.](https://github.com/MartaGyurova/tech-docu/blob/main/playGame.jpg)
 
 The game will start.
 
