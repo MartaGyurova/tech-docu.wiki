@@ -29,4 +29,4 @@ To be able to add friends, you need to be logged in your Steam account.
 #### Steps
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends&Chat"
-![This is the footer.](https://github.com/MartaGyurova/tech-docu/blob/main/)
+![This is the footer.](https://github.com/MartaGyurova/tech-docu/blob/main/steamFooter.png)
