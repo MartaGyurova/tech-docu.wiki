@@ -112,3 +112,12 @@ In order to start a game, you need to be logged into your Steam account and to o
 
 The game will start.
 
+***
+
+## Summary
+Thanks to Steam, you can enjoy a gaming experience on all major operating systems. New games are regularly added and if you still need convincing, here is an information graphic showing the number of games released on Steam in the years between 2014 and 2019.
+
+![This is an infographic.](https://github.com/MartaGyurova/tech-docu/blob/main/tech-docu-steam.PNG)
+
+#### Need help with something?
+Contact [mcranthii@gmail.com](mailto::mcranthii@gmail.com)
