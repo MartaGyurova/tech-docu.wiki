@@ -66,9 +66,11 @@ To add a game to your wish list, you need to be logged in your Steam account
 1. Search for the game you want to add to your wish list (You can use [How to search for games?](#How-to-search-for-games) for reference)
 2. Select it to open its profile
 3. Click on the "Add to your wish list"
+
 ![This is the add to wish list option.](https://github.com/MartaGyurova/tech-docu/blob/main/addToWishlist.PNG)
 
 After successfully adding to wishlist it will display this on the screen:
+
 ![This is the added to wish list option.](https://github.com/MartaGyurova/tech-docu/blob/main/addedToWishlist.jpg)
 
 ***
