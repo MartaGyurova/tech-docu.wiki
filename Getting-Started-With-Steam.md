@@ -24,7 +24,7 @@ As a Steam user, you can add people as friends. This allows you to:
 and many more options.
 
 ### Prerequisites 
-To be able to add friends, you need to be logged in your Steam account.
+To be able to add friends, you need to be logged into your Steam account.
 ### Steps
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends&Chat"
@@ -45,7 +45,7 @@ Once you click on the button, a friend request will be sent to the user. They wi
 
 ## How to search for games
 ### Prerequisites 
-To be able to search for games, you need to be logged in your Steam account.
+To be able to search for games, you need to be logged into your Steam account.
 ### Steps
 1. Open the Steam client
 2. Go to the search field
@@ -59,8 +59,9 @@ If the game is available in Steam, it will show up on the screen.
 *** 
 
 ## How to add games to wish list
+Adding a game to your wishlist helps you keep track of all the games that you are interested in, but not ready to buy. 
 ### Prerequisites 
-To add a game to your wish list, you need to be logged in your Steam account
+To add a game to your wish list, you need to be logged into your Steam account
 ### Steps
 1. Search for the game you want to add to your wish list (You can use [How to search for games?](#How-to-search-for-games) for reference)
 2. Select it to open its profile
@@ -75,7 +76,7 @@ After successfully adding to wishlist it will display this on the screen:
 ***
 ## How to purchase a game
 ### Prerequisites
-To purchase a game, you need to be logged in your Steam account
+To purchase a game, you need to be logged into your Steam account
 ### Steps
 1. Search for the game you want to purchase (You can use [How to search for games?](#How-to-search-for-games) for reference)
 2. Select it to open its profile
@@ -98,3 +99,15 @@ It will redirect you to the Payment Info screen.
 A "Thank you for your purchase" screen appears, telling you that an email confirmation of your purchase has been sent to you.
 
 ***
+
+## How to start a game
+### Prerequisites
+In order to start a game, you need to be logged into your Steam account and to own at least one game.
+### Steps
+1. Open the Steam client
+2. Click on "Library" 
+3. On the left side of the screen you see all of your games in your library. Select the game you wish to start
+4. Click on "Play"
+
+The game will start.
+
