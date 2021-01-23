@@ -20,6 +20,7 @@ As a Steam user, you can add people as friends. This allows you to:
 - send messages
 - see what games they are playing,
 - purchase games for them,
+
 and many more options.
 
 ### Prerequisites 
