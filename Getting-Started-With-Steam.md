@@ -1,5 +1,5 @@
 # A beginner guide on using the Steam platform
-In this topic you will learn how to get started with using Steam. Here are the features that are going to be 
+In this topic you will learn how to get started with Steam. Here are the features this guide is going to cover:
 
 1. [What is Steam?](#What-is-Steam-and-what-is-it-used-for)
 2. [How to add friends?](#How-to-add-friends)
@@ -14,10 +14,7 @@ Steam is a free cloud-based gaming library. It is an online platform which allow
 - use any computer to play the games they have bought from their Steam accounts
 - store a large collection of games without using too much computer memory.
 
-## Getting started
-Here are some helpful features to get you started with your Steam account
-***
-### How to add friends
+## How to add friends
 As a Steam user, you can add people as friends. This allows you to:
 - see when they are online, 
 - send messages
@@ -25,9 +22,9 @@ As a Steam user, you can add people as friends. This allows you to:
 - purchase games for them,
 and many more options.
 
-#### Prerequisites 
+### Prerequisites 
 To be able to add friends, you need to be logged in your Steam account.
-#### Steps
+### Steps
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends&Chat"
 ![This is the footer.](https://github.com/MartaGyurova/tech-docu/blob/main/steamFooter.PNG)
@@ -45,10 +42,10 @@ Once you click on the button, a friend request will be sent to the user. They wi
 
 ***
 
-### How to search for games
-#### Prerequisites 
+## How to search for games
+### Prerequisites 
 To be able to search for games, you need to be logged in your Steam account.
-#### Steps
+### Steps
 1. Open the Steam client
 2. Go to the search field
 
@@ -59,10 +56,10 @@ If the game is available in Steam, it will show up on the screen.
 
 *** 
 
-### How to add games to wish list
-#### Prerequisites 
+## How to add games to wish list
+### Prerequisites 
 To add a game to your wish list, you need to be logged in your Steam account
-#### Steps
+### Steps
 1. Search for the game you want to add to your wish list (You can use [How to search for games?](#How-to-search-for-games) for reference)
 2. Select it to open its profile
 3. Click on the "Add to your wish list"
